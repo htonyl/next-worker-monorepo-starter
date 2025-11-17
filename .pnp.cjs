@@ -143,6 +143,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@cloudflare/workers-types", [\
+      ["npm:4.20250902.0", {\
+        "packageLocation": "../../../.yarn/berry/cache/@cloudflare-workers-types-npm-4.20250902.0-964f2f0604-10c0.zip/node_modules/@cloudflare/workers-types/",\
+        "packageDependencies": [\
+          ["@cloudflare/workers-types", "npm:4.20250902.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@cspotcode/source-map-support", [\
       ["npm:0.8.1", {\
         "packageLocation": "../../../.yarn/berry/cache/@cspotcode-source-map-support-npm-0.8.1-964f2de99d-10c0.zip/node_modules/@cspotcode/source-map-support/",\
@@ -1095,9 +1104,10 @@ const RAW_RUNTIME_STATE =
       ["workspace:apps/worker", {\
         "packageLocation": "./apps/worker/",\
         "packageDependencies": [\
+          ["@cloudflare/workers-types", "npm:4.20250902.0"],\
           ["@next-worker-monorepo-starter/worker", "workspace:apps/worker"],\
           ["hono", "npm:4.10.6"],\
-          ["wrangler", "virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:4.47.0"]\
+          ["wrangler", "virtual:345decfc91c5f5c16125c53f62df587a06b43afbec120543ba606656b7584fa8601ba16d8f38cc2c662b5d840f0ac6f629cdc645f8f75e0f1b696a0470c9b64a#npm:4.47.0"]\
         ],\
         "linkType": "SOFT"\
       }]\
@@ -6310,6 +6320,28 @@ const RAW_RUNTIME_STATE =
           ["wrangler", "npm:4.47.0"]\
         ],\
         "linkType": "SOFT"\
+      }],\
+      ["virtual:345decfc91c5f5c16125c53f62df587a06b43afbec120543ba606656b7584fa8601ba16d8f38cc2c662b5d840f0ac6f629cdc645f8f75e0f1b696a0470c9b64a#npm:4.47.0", {\
+        "packageLocation": "./.yarn/__virtual__/wrangler-virtual-80622cf2be/4/.yarn/berry/cache/wrangler-npm-4.47.0-ce1e43d102-10c0.zip/node_modules/wrangler/",\
+        "packageDependencies": [\
+          ["@cloudflare/kv-asset-handler", "npm:0.4.0"],\
+          ["@cloudflare/unenv-preset", "virtual:12b9ec209b53f5197cf50337a413cb51cd83a5ad6c39b35e360754e80a373237530c21c9e84a5d4441c9db2c963a0a78caea655393c1a4e15dd57702b07b81de#npm:2.7.10"],\
+          ["@cloudflare/workers-types", "npm:4.20250902.0"],\
+          ["@types/cloudflare__workers-types", null],\
+          ["blake3-wasm", "npm:2.1.5"],\
+          ["esbuild", "npm:0.25.4"],\
+          ["fsevents", "patch:fsevents@npm%3A2.3.3#optional!builtin<compat/fsevents>::version=2.3.3&hash=df0bf1"],\
+          ["miniflare", "npm:4.20251109.0"],\
+          ["path-to-regexp", "npm:6.3.0"],\
+          ["unenv", "npm:2.0.0-rc.24"],\
+          ["workerd", "npm:1.20251109.0"],\
+          ["wrangler", "virtual:345decfc91c5f5c16125c53f62df587a06b43afbec120543ba606656b7584fa8601ba16d8f38cc2c662b5d840f0ac6f629cdc645f8f75e0f1b696a0470c9b64a#npm:4.47.0"]\
+        ],\
+        "packagePeers": [\
+          "@cloudflare/workers-types",\
+          "@types/cloudflare__workers-types"\
+        ],\
+        "linkType": "HARD"\
       }],\
       ["virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:4.47.0", {\
         "packageLocation": "./.yarn/__virtual__/wrangler-virtual-12b9ec209b/4/.yarn/berry/cache/wrangler-npm-4.47.0-ce1e43d102-10c0.zip/node_modules/wrangler/",\
