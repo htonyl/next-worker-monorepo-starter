@@ -1047,6 +1047,70 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@formatjs/ecma402-abstract", [\
+      ["npm:2.3.6", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-ecma402-abstract-npm-2.3.6-b28618e55c-10c0.zip/node_modules/@formatjs/ecma402-abstract/",\
+        "packageDependencies": [\
+          ["@formatjs/ecma402-abstract", "npm:2.3.6"],\
+          ["@formatjs/fast-memoize", "npm:2.2.7"],\
+          ["@formatjs/intl-localematcher", "npm:0.6.2"],\
+          ["decimal.js", "npm:10.6.0"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@formatjs/fast-memoize", [\
+      ["npm:2.2.7", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-fast-memoize-npm-2.2.7-bc909b3b5a-10c0.zip/node_modules/@formatjs/fast-memoize/",\
+        "packageDependencies": [\
+          ["@formatjs/fast-memoize", "npm:2.2.7"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@formatjs/icu-messageformat-parser", [\
+      ["npm:2.11.4", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-icu-messageformat-parser-npm-2.11.4-b051248584-10c0.zip/node_modules/@formatjs/icu-messageformat-parser/",\
+        "packageDependencies": [\
+          ["@formatjs/ecma402-abstract", "npm:2.3.6"],\
+          ["@formatjs/icu-messageformat-parser", "npm:2.11.4"],\
+          ["@formatjs/icu-skeleton-parser", "npm:1.8.16"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@formatjs/icu-skeleton-parser", [\
+      ["npm:1.8.16", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-icu-skeleton-parser-npm-1.8.16-e9d6e923fd-10c0.zip/node_modules/@formatjs/icu-skeleton-parser/",\
+        "packageDependencies": [\
+          ["@formatjs/ecma402-abstract", "npm:2.3.6"],\
+          ["@formatjs/icu-skeleton-parser", "npm:1.8.16"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@formatjs/intl-localematcher", [\
+      ["npm:0.5.10", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-intl-localematcher-npm-0.5.10-eec39cf7ea-10c0.zip/node_modules/@formatjs/intl-localematcher/",\
+        "packageDependencies": [\
+          ["@formatjs/intl-localematcher", "npm:0.5.10"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:0.6.2", {\
+        "packageLocation": "../../../.yarn/berry/cache/@formatjs-intl-localematcher-npm-0.6.2-984821923e-10c0.zip/node_modules/@formatjs/intl-localematcher/",\
+        "packageDependencies": [\
+          ["@formatjs/intl-localematcher", "npm:0.6.2"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@headlessui/react", [\
       ["npm:2.2.0", {\
         "packageLocation": "../../../.yarn/berry/cache/@headlessui-react-npm-2.2.0-13e49b315d-10c0.zip/node_modules/@headlessui/react/",\
@@ -1684,6 +1748,7 @@ const RAW_RUNTIME_STATE =
           ["jose", "npm:6.1.2"],\
           ["lucide-react", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:0.554.0"],\
           ["next", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:15.5.6"],\
+          ["next-intl", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:4.5.5"],\
           ["next-themes", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:0.4.6"],\
           ["react", "npm:19.1.0"],\
           ["react-dom", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:19.1.0"],\
@@ -3162,6 +3227,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@schummar/icu-type-parser", [\
+      ["npm:1.21.5", {\
+        "packageLocation": "../../../.yarn/berry/cache/@schummar-icu-type-parser-npm-1.21.5-6a2ef0a56f-10c0.zip/node_modules/@schummar/icu-type-parser/",\
+        "packageDependencies": [\
+          ["@schummar/icu-type-parser", "npm:1.21.5"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@sindresorhus/is", [\
       ["npm:7.1.1", {\
         "packageLocation": "../../../.yarn/berry/cache/@sindresorhus-is-npm-7.1.1-df1121bb40-10c0.zip/node_modules/@sindresorhus/is/",\
@@ -3189,6 +3263,139 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["@swc/core", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-virtual-da91549e93/node_modules/@swc/core/",\
+        "packageDependencies": [\
+          ["@swc/core", "npm:1.15.2"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-virtual-da91549e93/node_modules/@swc/core/",\
+        "packageDependencies": [\
+          ["@swc/core", "virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:1.15.2"],\
+          ["@swc/core-darwin-arm64", "npm:1.15.2"],\
+          ["@swc/core-darwin-x64", "npm:1.15.2"],\
+          ["@swc/core-linux-arm-gnueabihf", "npm:1.15.2"],\
+          ["@swc/core-linux-arm64-gnu", "npm:1.15.2"],\
+          ["@swc/core-linux-arm64-musl", "npm:1.15.2"],\
+          ["@swc/core-linux-x64-gnu", "npm:1.15.2"],\
+          ["@swc/core-linux-x64-musl", "npm:1.15.2"],\
+          ["@swc/core-win32-arm64-msvc", "npm:1.15.2"],\
+          ["@swc/core-win32-ia32-msvc", "npm:1.15.2"],\
+          ["@swc/core-win32-x64-msvc", "npm:1.15.2"],\
+          ["@swc/counter", "npm:0.1.3"],\
+          ["@swc/helpers", null],\
+          ["@swc/types", "npm:0.1.25"],\
+          ["@types/swc__helpers", null]\
+        ],\
+        "packagePeers": [\
+          "@swc/helpers",\
+          "@types/swc__helpers"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-darwin-arm64", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-darwin-arm64-npm-1.15.2-4c31195e71/node_modules/@swc/core-darwin-arm64/",\
+        "packageDependencies": [\
+          ["@swc/core-darwin-arm64", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-darwin-x64", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-darwin-x64-npm-1.15.2-fa1512f48e/node_modules/@swc/core-darwin-x64/",\
+        "packageDependencies": [\
+          ["@swc/core-darwin-x64", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-linux-arm-gnueabihf", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-linux-arm-gnueabihf-npm-1.15.2-ccaf744fcf/node_modules/@swc/core-linux-arm-gnueabihf/",\
+        "packageDependencies": [\
+          ["@swc/core-linux-arm-gnueabihf", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-linux-arm64-gnu", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-linux-arm64-gnu-npm-1.15.2-54a935014a/node_modules/@swc/core-linux-arm64-gnu/",\
+        "packageDependencies": [\
+          ["@swc/core-linux-arm64-gnu", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-linux-arm64-musl", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-linux-arm64-musl-npm-1.15.2-f1a1300740/node_modules/@swc/core-linux-arm64-musl/",\
+        "packageDependencies": [\
+          ["@swc/core-linux-arm64-musl", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-linux-x64-gnu", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-linux-x64-gnu-npm-1.15.2-407ce67b62/node_modules/@swc/core-linux-x64-gnu/",\
+        "packageDependencies": [\
+          ["@swc/core-linux-x64-gnu", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-linux-x64-musl", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-linux-x64-musl-npm-1.15.2-062c084c44/node_modules/@swc/core-linux-x64-musl/",\
+        "packageDependencies": [\
+          ["@swc/core-linux-x64-musl", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-win32-arm64-msvc", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-win32-arm64-msvc-npm-1.15.2-590d7f4ad3/node_modules/@swc/core-win32-arm64-msvc/",\
+        "packageDependencies": [\
+          ["@swc/core-win32-arm64-msvc", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-win32-ia32-msvc", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-win32-ia32-msvc-npm-1.15.2-dccf6941c9/node_modules/@swc/core-win32-ia32-msvc/",\
+        "packageDependencies": [\
+          ["@swc/core-win32-ia32-msvc", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/core-win32-x64-msvc", [\
+      ["npm:1.15.2", {\
+        "packageLocation": "./.yarn/unplugged/@swc-core-win32-x64-msvc-npm-1.15.2-53914559a2/node_modules/@swc/core-win32-x64-msvc/",\
+        "packageDependencies": [\
+          ["@swc/core-win32-x64-msvc", "npm:1.15.2"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/counter", [\
+      ["npm:0.1.3", {\
+        "packageLocation": "../../../.yarn/berry/cache/@swc-counter-npm-0.1.3-ce42b0e3f5-10c0.zip/node_modules/@swc/counter/",\
+        "packageDependencies": [\
+          ["@swc/counter", "npm:0.1.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["@swc/helpers", [\
       ["npm:0.5.15", {\
         "packageLocation": "../../../.yarn/berry/cache/@swc-helpers-npm-0.5.15-a7a06a73bc-10c0.zip/node_modules/@swc/helpers/",\
@@ -3203,6 +3410,16 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@swc/helpers", "npm:0.5.17"],\
           ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["@swc/types", [\
+      ["npm:0.1.25", {\
+        "packageLocation": "../../../.yarn/berry/cache/@swc-types-npm-0.1.25-8a74ae00bc-10c0.zip/node_modules/@swc/types/",\
+        "packageDependencies": [\
+          ["@swc/counter", "npm:0.1.3"],\
+          ["@swc/types", "npm:0.1.25"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -4919,6 +5136,15 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["decimal.js", [\
+      ["npm:10.6.0", {\
+        "packageLocation": "../../../.yarn/berry/cache/decimal.js-npm-10.6.0-a72c1b8a2f-10c0.zip/node_modules/decimal.js/",\
+        "packageDependencies": [\
+          ["decimal.js", "npm:10.6.0"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["decimal.js-light", [\
       ["npm:2.5.1", {\
         "packageLocation": "../../../.yarn/berry/cache/decimal.js-light-npm-2.5.1-2a858493a8-10c0.zip/node_modules/decimal.js-light/",\
@@ -6595,6 +6821,19 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["intl-messageformat", [\
+      ["npm:10.7.18", {\
+        "packageLocation": "../../../.yarn/berry/cache/intl-messageformat-npm-10.7.18-b63c15bddc-10c0.zip/node_modules/intl-messageformat/",\
+        "packageDependencies": [\
+          ["@formatjs/ecma402-abstract", "npm:2.3.6"],\
+          ["@formatjs/fast-memoize", "npm:2.2.7"],\
+          ["@formatjs/icu-messageformat-parser", "npm:2.11.4"],\
+          ["intl-messageformat", "npm:10.7.18"],\
+          ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["ip-address", [\
       ["npm:10.1.0", {\
         "packageLocation": "../../../.yarn/berry/cache/ip-address-npm-10.1.0-d5d5693401-10c0.zip/node_modules/ip-address/",\
@@ -7577,6 +7816,51 @@ const RAW_RUNTIME_STATE =
         "linkType": "HARD"\
       }]\
     ]],\
+    ["next-intl", [\
+      ["npm:4.5.5", {\
+        "packageLocation": "../../../.yarn/berry/cache/next-intl-npm-4.5.5-4bb67dce07-10c0.zip/node_modules/next-intl/",\
+        "packageDependencies": [\
+          ["next-intl", "npm:4.5.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:4.5.5", {\
+        "packageLocation": "./.yarn/__virtual__/next-intl-virtual-93fe84fb3b/4/.yarn/berry/cache/next-intl-npm-4.5.5-4bb67dce07-10c0.zip/node_modules/next-intl/",\
+        "packageDependencies": [\
+          ["@formatjs/intl-localematcher", "npm:0.5.10"],\
+          ["@swc/core", "virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:1.15.2"],\
+          ["@types/next", null],\
+          ["@types/react", "npm:19.2.5"],\
+          ["@types/typescript", null],\
+          ["negotiator", "npm:1.0.0"],\
+          ["next", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:15.5.6"],\
+          ["next-intl", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:4.5.5"],\
+          ["next-intl-swc-plugin-extractor", "npm:4.5.5"],\
+          ["po-parser", "npm:0.1.3"],\
+          ["react", "npm:19.1.0"],\
+          ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
+          ["use-intl", "virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:4.5.5"]\
+        ],\
+        "packagePeers": [\
+          "@types/next",\
+          "@types/react",\
+          "@types/typescript",\
+          "next",\
+          "react",\
+          "typescript"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["next-intl-swc-plugin-extractor", [\
+      ["npm:4.5.5", {\
+        "packageLocation": "../../../.yarn/berry/cache/next-intl-swc-plugin-extractor-npm-4.5.5-6cab771cf0-10c0.zip/node_modules/next-intl-swc-plugin-extractor/",\
+        "packageDependencies": [\
+          ["next-intl-swc-plugin-extractor", "npm:4.5.5"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
     ["next-themes", [\
       ["npm:0.4.6", {\
         "packageLocation": "../../../.yarn/berry/cache/next-themes-npm-0.4.6-7c480d5b1d-10c0.zip/node_modules/next-themes/",\
@@ -7898,6 +8182,15 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../.yarn/berry/cache/picomatch-npm-4.0.3-0a647b87cc-10c0.zip/node_modules/picomatch/",\
         "packageDependencies": [\
           ["picomatch", "npm:4.0.3"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["po-parser", [\
+      ["npm:0.1.3", {\
+        "packageLocation": "../../../.yarn/berry/cache/po-parser-npm-0.1.3-5b77049201-10c0.zip/node_modules/po-parser/",\
+        "packageDependencies": [\
+          ["po-parser", "npm:0.1.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -9334,6 +9627,31 @@ const RAW_RUNTIME_STATE =
           ["react", "npm:19.1.0"],\
           ["tslib", "npm:2.8.1"],\
           ["use-callback-ref", "virtual:a643d3a55c442487611d080158b2a7862993c940e5dc575ef4c7ade3ce723ac1e18af9b582b104e3ff03026fc62d74b405a747ec8a3b8d19c2072e9549cba585#npm:1.3.3"]\
+        ],\
+        "packagePeers": [\
+          "@types/react",\
+          "react"\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["use-intl", [\
+      ["npm:4.5.5", {\
+        "packageLocation": "../../../.yarn/berry/cache/use-intl-npm-4.5.5-8d518e415d-10c0.zip/node_modules/use-intl/",\
+        "packageDependencies": [\
+          ["use-intl", "npm:4.5.5"]\
+        ],\
+        "linkType": "SOFT"\
+      }],\
+      ["virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:4.5.5", {\
+        "packageLocation": "./.yarn/__virtual__/use-intl-virtual-370e73d31d/4/.yarn/berry/cache/use-intl-npm-4.5.5-8d518e415d-10c0.zip/node_modules/use-intl/",\
+        "packageDependencies": [\
+          ["@formatjs/fast-memoize", "npm:2.2.7"],\
+          ["@schummar/icu-type-parser", "npm:1.21.5"],\
+          ["@types/react", "npm:19.2.5"],\
+          ["intl-messageformat", "npm:10.7.18"],\
+          ["react", "npm:19.1.0"],\
+          ["use-intl", "virtual:93fe84fb3ba963eba73ff8239a8069e0f6231513e189439f9c94fba9aea21983ffa0c38e6986de74c11606f6dd9cbaa0e00335f8c315fe9a804d49c8980f29e0#npm:4.5.5"]\
         ],\
         "packagePeers": [\
           "@types/react",\
