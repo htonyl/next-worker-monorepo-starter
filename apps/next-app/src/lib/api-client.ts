@@ -98,19 +98,19 @@ class APIClient {
     return this.request("/admin/users-list");
   }
 
-  async getUser(lineId: string): Promise<User> {
-    return this.request(`/admin/users/${lineId}`);
+  async getUser(id: string): Promise<User> {
+    return this.request(`/admin/users/${id}`);
   }
 
   async updateUser(
-    lineId: string,
+    id: string,
     data: {
       name?: string;
       phoneNumber?: string;
       accountManager?: string;
     }
   ): Promise<User> {
-    return this.request(`/admin/users/${lineId}`, {
+    return this.request(`/admin/users/${id}`, {
       method: "PUT",
       body: JSON.stringify(data),
     });

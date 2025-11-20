@@ -25,27 +25,14 @@ export default function UsersPage() {
       cell: ({ row }) => row.original.name || "—",
     },
     {
-      accessorKey: "lineId",
-      header: "LINE ID",
-      cell: ({ row }) => (
-        <code className="text-xs">{row.original.lineId}</code>
-      ),
-    },
-    {
-      accessorKey: "phoneNumber",
-      header: "Phone",
-      cell: ({ row }) => row.original.phoneNumber || "—",
-    },
-    {
-      accessorKey: "accountManager",
-      header: "Account Manager",
-      cell: ({ row }) => row.original.accountManager || "—",
+      accessorKey: "id",
+      header: "ID",
+      cell: ({ row }) => <code className="text-xs">{row.original.id}</code>,
     },
     {
       accessorKey: "createdAt",
       header: "Joined",
-      cell: ({ row }) =>
-        new Date(row.original.createdAt).toLocaleDateString(),
+      cell: ({ row }) => new Date(row.original.createdAt).toLocaleDateString(),
     },
     {
       id: "actions",
@@ -54,9 +41,7 @@ export default function UsersPage() {
         <Button
           variant="ghost"
           size="sm"
-          onClick={() =>
-            router.push(`/customers/users/${row.original.lineId}`)
-          }
+          onClick={() => router.push(`/customers/users/${row.original.id}`)}
         >
           <Eye className="mr-2 h-4 w-4" />
           View
@@ -70,9 +55,7 @@ export default function UsersPage() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-3xl font-bold tracking-tight">Users</h1>
-          <p className="text-muted-foreground">
-            Manage your LINE bot users
-          </p>
+          <p className="text-muted-foreground">Manage your users</p>
         </div>
         {users && (
           <Badge variant="secondary" className="text-lg px-4 py-2">

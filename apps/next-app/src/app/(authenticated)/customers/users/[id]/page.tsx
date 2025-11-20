@@ -19,8 +19,6 @@ export default function UserDetailPage() {
 
   const [formData, setFormData] = useState({
     name: "",
-    phoneNumber: "",
-    accountManager: "",
   });
 
   const { data: user, isLoading: userLoading } = useQuery({
@@ -32,18 +30,12 @@ export default function UserDetailPage() {
     if (user) {
       setFormData({
         name: user.name || "",
-        phoneNumber: user.phoneNumber || "",
-        accountManager: user.accountManager || "",
       });
     }
   }, [user]);
 
   const updateMutation = useMutation({
-    mutationFn: (data: {
-      name?: string;
-      phoneNumber?: string;
-      accountManager?: string;
-    }) => apiClient.updateUser(id, data),
+    mutationFn: (data: { name?: string }) => apiClient.updateUser(id, data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["user", id] });
       queryClient.invalidateQueries({ queryKey: ["users"] });
@@ -94,10 +86,10 @@ export default function UserDetailPage() {
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="space-y-2">
-            <Label htmlFor="lineId">LINE ID</Label>
+            <Label htmlFor="id">ID</Label>
             <Input
-              id="lineId"
-              value={user.lineId || id}
+              id="id"
+              value={user.id || id}
               disabled
               className="font-mono text-sm"
             />
@@ -111,34 +103,6 @@ export default function UserDetailPage() {
                 setFormData((prev) => ({ ...prev, name: e.target.value }))
               }
               placeholder="Enter name"
-            />
-          </div>
-          <div className="space-y-2">
-            <Label htmlFor="phoneNumber">Phone Number</Label>
-            <Input
-              id="phoneNumber"
-              value={formData.phoneNumber}
-              onChange={(e) =>
-                setFormData((prev) => ({
-                  ...prev,
-                  phoneNumber: e.target.value,
-                }))
-              }
-              placeholder="Enter phone number"
-            />
-          </div>
-          <div className="space-y-2">
-            <Label htmlFor="accountManager">Account Manager</Label>
-            <Input
-              id="accountManager"
-              value={formData.accountManager}
-              onChange={(e) =>
-                setFormData((prev) => ({
-                  ...prev,
-                  accountManager: e.target.value,
-                }))
-              }
-              placeholder="Enter account manager"
             />
           </div>
           <Button

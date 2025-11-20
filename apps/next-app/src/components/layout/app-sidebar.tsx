@@ -1,14 +1,13 @@
 "use client";
 
 import * as React from "react";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 import { usePathname } from "next/navigation";
+import { useTranslations } from "next-intl";
 import {
   LayoutDashboard,
   Users,
-  FileText,
   Settings,
-  ChevronDown,
 } from "lucide-react";
 
 import {
@@ -20,51 +19,44 @@ import {
   SidebarMenu,
   SidebarMenuButton,
   SidebarMenuItem,
-  SidebarMenuSub,
-  SidebarMenuSubButton,
-  SidebarMenuSubItem,
 } from "@/components/ui/sidebar";
-import {
-  Collapsible,
-  CollapsibleContent,
-  CollapsibleTrigger,
-} from "@/components/ui/collapsible";
-
-const navigation = [
-  {
-    title: "Overview",
-    items: [
-      {
-        title: "Dashboard",
-        icon: LayoutDashboard,
-        href: "/dashboard",
-      },
-    ],
-  },
-  {
-    title: "Customers",
-    items: [
-      {
-        title: "Users",
-        icon: Users,
-        href: "/customers/users",
-      },
-    ],
-  },
-  {
-    title: "Settings",
-    items: [
-      {
-        title: "Admin Users",
-        icon: Settings,
-        href: "/settings/admins",
-      },
-    ],
-  },
-];
 
 export function AppSidebar() {
   const pathname = usePathname();
+  const t = useTranslations();
+
+  const navigation = [
+    {
+      title: t("dashboard.overview"),
+      items: [
+        {
+          title: t("nav.dashboard"),
+          icon: LayoutDashboard,
+          href: "/dashboard",
+        },
+      ],
+    },
+    {
+      title: t("nav.customers"),
+      items: [
+        {
+          title: t("nav.users"),
+          icon: Users,
+          href: "/customers/users",
+        },
+      ],
+    },
+    {
+      title: t("nav.settings"),
+      items: [
+        {
+          title: t("nav.admins"),
+          icon: Settings,
+          href: "/settings/admins",
+        },
+      ],
+    },
+  ];
 
   return (
     <Sidebar>

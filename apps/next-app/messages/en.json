@@ -1,0 +1,35 @@
+{
+  "common": {
+    "loading": "Loading..."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "customers": "Customers",
+    "users": "Users",
+    "settings": "Settings",
+    "admins": "Admins",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "loginTitle": "Admin Login",
+    "loginDescription": "Enter your credentials to access the admin dashboard",
+    "invalidCredentials": "Invalid credentials",
+    "loginSuccess": "Login successful"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcomeMessage": "Welcome to Next + Worker Monorepo Starter Dashboard",
+    "overview": "Overview",
+    "statistics": "Statistics"
+  },
+  "users": {
+    "title": "Users",
+    "totalUsers": "Total Users"
+  },
+  "admins": {
+    "title": "Admins"
+  }
+}
