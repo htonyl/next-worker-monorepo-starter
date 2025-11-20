@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useQuery, useMutation, useQueryClient } from "@tanstack/react-query";
+import { useTranslations } from "next-intl";
 import { apiClient } from "@/lib/api-client";
 import { useAuth } from "@/lib/auth-context";
 import { DataTable } from "@/components/data-table";
@@ -30,6 +31,8 @@ import { ColumnDef } from "@tanstack/react-table";
 import type { AdminUser } from "@/lib/types";
 
 export default function AdminUsersPage() {
+  const t = useTranslations("admins");
+  const tCommon = useTranslations("common");
   const { user: currentUser } = useAuth();
   const [isCreateOpen, setIsCreateOpen] = useState(false);
   const [editingItem, setEditingItem] = useState<AdminUser | null>(null);
@@ -47,9 +50,9 @@ export default function AdminUsersPage() {
     return (
       <div className="flex flex-col items-center justify-center min-h-[400px] text-center">
         <Shield className="h-12 w-12 text-muted-foreground mb-4" />
-        <h3 className="text-lg font-semibold">Access Denied</h3>
+        <h3 className="text-lg font-semibold">{t("accessDenied")}</h3>
         <p className="text-muted-foreground">
-          Only super admins can manage admin users.
+          {t("accessDeniedMessage")}
         </p>
       </div>
     );
@@ -69,12 +72,12 @@ export default function AdminUsersPage() {
     }) => apiClient.createAdminUser(data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["admin-users"] });
-      toast.success("Admin user created successfully");
+      toast.success(t("createSuccess"));
       setIsCreateOpen(false);
       setFormData({ email: "", name: "", password: "", role: "admin" });
     },
     onError: (error) => {
-      toast.error(error instanceof Error ? error.message : "Failed to create");
+      toast.error(error instanceof Error ? error.message : t("createFailed"));
     },
   });
 
@@ -88,12 +91,12 @@ export default function AdminUsersPage() {
     }) => apiClient.updateAdminUser(id, data),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["admin-users"] });
-      toast.success("Admin user updated successfully");
+      toast.success(t("updateSuccess"));
       setEditingItem(null);
       setFormData({ email: "", name: "", password: "", role: "admin" });
     },
     onError: (error) => {
-      toast.error(error instanceof Error ? error.message : "Failed to update");
+      toast.error(error instanceof Error ? error.message : t("updateFailed"));
     },
   });
 
@@ -101,20 +104,20 @@ export default function AdminUsersPage() {
     mutationFn: (id: string) => apiClient.deleteAdminUser(id),
     onSuccess: () => {
       queryClient.invalidateQueries({ queryKey: ["admin-users"] });
-      toast.success("Admin user deleted successfully");
+      toast.success(t("deleteSuccess"));
     },
     onError: (error) => {
-      toast.error(error instanceof Error ? error.message : "Failed to delete");
+      toast.error(error instanceof Error ? error.message : t("deleteFailed"));
     },
   });
 
   const handleCreate = () => {
     if (!formData.email || !formData.name || !formData.password) {
-      toast.error("Please fill in all fields");
+      toast.error(t("fillAllFields"));
       return;
     }
     if (formData.password.length < 8) {
-      toast.error("Password must be at least 8 characters");
+      toast.error(t("passwordMinLength"));
       return;
     }
     createMutation.mutate(formData);
@@ -122,7 +125,7 @@ export default function AdminUsersPage() {
 
   const handleUpdate = () => {
     if (!editingItem || !formData.name || !formData.email) {
-      toast.error("Please fill in all fields");
+      toast.error(t("fillAllFields"));
       return;
     }
     updateMutation.mutate({
@@ -147,10 +150,10 @@ export default function AdminUsersPage() {
 
   const handleDelete = (id: string) => {
     if (id === currentUser.id) {
-      toast.error("You cannot delete your own account");
+      toast.error(t("cannotDeleteSelf"));
       return;
     }
-    if (confirm("Are you sure you want to delete this admin user?")) {
+    if (confirm(t("deleteConfirm"))) {
       deleteMutation.mutate(id);
     }
   };
@@ -171,15 +174,15 @@ export default function AdminUsersPage() {
   const columns: ColumnDef<AdminUser>[] = [
     {
       accessorKey: "name",
-      header: "Name",
+      header: t("name"),
     },
     {
       accessorKey: "email",
-      header: "Email",
+      header: t("email"),
     },
     {
       accessorKey: "role",
-      header: "Role",
+      header: t("role"),
       cell: ({ row }) => (
         <Badge variant={getRoleBadgeVariant(row.original.role)}>
           {row.original.role.replace("_", " ")}
@@ -188,13 +191,13 @@ export default function AdminUsersPage() {
     },
     {
       accessorKey: "createdAt",
-      header: "Created",
+      header: t("created"),
       cell: ({ row }) =>
         new Date(row.original.createdAt).toLocaleDateString(),
     },
     {
       id: "actions",
-      header: "Actions",
+      header: tCommon("actions"),
       cell: ({ row }) => (
         <div className="flex gap-2">
           <Button
@@ -221,14 +224,14 @@ export default function AdminUsersPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight">Admin Users</h1>
+          <h1 className="text-3xl font-bold tracking-tight">{t("adminUsers")}</h1>
           <p className="text-muted-foreground">
-            Manage administrator accounts and permissions
+            {t("description")}
           </p>
         </div>
         <Button onClick={() => setIsCreateOpen(true)}>
           <Plus className="mr-2 h-4 w-4" />
-          Add Admin User
+          {t("addAdminUser")}
         </Button>
       </div>
 
@@ -241,7 +244,7 @@ export default function AdminUsersPage() {
           columns={columns}
           data={admins || []}
           searchKey="name"
-          searchPlaceholder="Search admin users..."
+          searchPlaceholder={t("searchPlaceholder")}
         />
       )}
 
@@ -258,18 +261,18 @@ export default function AdminUsersPage() {
         <DialogContent>
           <DialogHeader>
             <DialogTitle>
-              {editingItem ? "Edit Admin User" : "Create Admin User"}
+              {editingItem ? t("editAdminUser") : t("createAdminUser")}
             </DialogTitle>
             <DialogDescription>
               {editingItem
-                ? "Update the admin user details and permissions"
-                : "Add a new administrator to the system"}
+                ? t("updateDescription")
+                : t("createDescription")}
             </DialogDescription>
           </DialogHeader>
 
           <div className="space-y-4">
             <div className="space-y-2">
-              <Label htmlFor="email">Email</Label>
+              <Label htmlFor="email">{t("emailLabel")}</Label>
               <Input
                 id="email"
                 type="email"
@@ -277,24 +280,24 @@ export default function AdminUsersPage() {
                 onChange={(e) =>
                   setFormData((prev) => ({ ...prev, email: e.target.value }))
                 }
-                placeholder="admin@example.com"
+                placeholder={t("emailPlaceholder")}
                 disabled={!!editingItem}
               />
             </div>
             <div className="space-y-2">
-              <Label htmlFor="name">Name</Label>
+              <Label htmlFor="name">{t("nameLabel")}</Label>
               <Input
                 id="name"
                 value={formData.name}
                 onChange={(e) =>
                   setFormData((prev) => ({ ...prev, name: e.target.value }))
                 }
-                placeholder="John Doe"
+                placeholder={t("namePlaceholder")}
               />
             </div>
             {!editingItem && (
               <div className="space-y-2">
-                <Label htmlFor="password">Password</Label>
+                <Label htmlFor="password">{t("passwordLabel")}</Label>
                 <Input
                   id="password"
                   type="password"
@@ -305,12 +308,12 @@ export default function AdminUsersPage() {
                       password: e.target.value,
                     }))
                   }
-                  placeholder="Minimum 8 characters"
+                  placeholder={t("passwordPlaceholder")}
                 />
               </div>
             )}
             <div className="space-y-2">
-              <Label htmlFor="role">Role</Label>
+              <Label htmlFor="role">{t("roleLabel")}</Label>
               <Select
                 value={formData.role}
                 onValueChange={(value) =>
@@ -321,17 +324,15 @@ export default function AdminUsersPage() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="super_admin">Super Admin</SelectItem>
-                  <SelectItem value="admin">Admin</SelectItem>
-                  <SelectItem value="viewer">Viewer</SelectItem>
+                  <SelectItem value="super_admin">{t("superAdmin")}</SelectItem>
+                  <SelectItem value="admin">{t("admin")}</SelectItem>
+                  <SelectItem value="viewer">{t("viewer")}</SelectItem>
                 </SelectContent>
               </Select>
               <p className="text-xs text-muted-foreground">
-                {formData.role === "super_admin" &&
-                  "Full access to all features including user management"}
-                {formData.role === "admin" &&
-                  "Can manage content and approve submissions"}
-                {formData.role === "viewer" && "Read-only access to all sections"}
+                {formData.role === "super_admin" && t("roleSuperAdminDesc")}
+                {formData.role === "admin" && t("roleAdminDesc")}
+                {formData.role === "viewer" && t("roleViewerDesc")}
               </p>
             </div>
           </div>
@@ -345,13 +346,13 @@ export default function AdminUsersPage() {
                 setFormData({ email: "", name: "", password: "", role: "admin" });
               }}
             >
-              Cancel
+              {tCommon("cancel")}
             </Button>
             <Button
               onClick={editingItem ? handleUpdate : handleCreate}
               disabled={createMutation.isPending || updateMutation.isPending}
             >
-              {editingItem ? "Update" : "Create"}
+              {editingItem ? tCommon("edit") : tCommon("create")}
             </Button>
           </DialogFooter>
         </DialogContent>

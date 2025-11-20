@@ -1,6 +1,10 @@
 {
   "common": {
-    "loading": "加載中..."
+    "loading": "加載中...",
+    "cancel": "取消",
+    "edit": "編輯",
+    "create": "創建",
+    "actions": "操作"
   },
   "nav": {
     "dashboard": "儀表板",
@@ -21,15 +25,61 @@
   },
   "dashboard": {
     "title": "儀表板",
+    "description": "歡迎回來！這是您應用的最新動態。",
     "welcomeMessage": "歡迎來到 Next + Worker Monorepo Starter 管理員儀表板",
     "overview": "概覽",
     "statistics": "統計"
   },
   "users": {
     "title": "用戶",
-    "totalUsers": "總用戶數"
+    "description": "管理您的用戶",
+    "id": "ID",
+    "name": "名稱",
+    "joined": "加入時間",
+    "view": "查看",
+    "totalUsers": "總用戶數",
+    "totalUsersCount": "{count} 總用戶",
+    "searchPlaceholder": "按名稱搜索用戶..."
   },
   "admins": {
-    "title": "管理員"
+    "title": "管理員",
+    "adminUsers": "管理員用戶",
+    "description": "管理管理員帳戶和權限",
+    "name": "名稱",
+    "nameLabel": "名稱",
+    "email": "電子郵件",
+    "emailLabel": "電子郵件",
+    "passwordLabel": "密碼",
+    "passwordPlaceholder": "最少 8 個字符",
+    "passwordMinLength": "密碼必須至少 8 個字符",
+    "role": "角色",
+    "roleLabel": "角色",
+    "created": "創建時間",
+    "superAdmin": "超級管理員",
+    "admin": "管理員",
+    "viewer": "查看者",
+    "addAdminUser": "添加管理員用戶",
+    "createAdminUser": "創建管理員用戶",
+    "editAdminUser": "編輯管理員用戶",
+    "createSuccess": "管理員用戶已成功創建",
+    "createFailed": "創建失敗",
+    "updateSuccess": "管理員用戶已成功更新",
+    "updateFailed": "更新失敗",
+    "deleteSuccess": "管理員用戶已成功刪除",
+    "deleteFailed": "刪除失敗",
+    "deleteConfirm": "您確定要刪除此管理員用戶嗎？",
+    "cannotDeleteSelf": "您無法刪除自己的帳戶",
+    "fillAllFields": "請填寫所有字段",
+    "createDescription": "向系統添加新的管理員",
+    "updateDescription": "更新管理員用戶詳情和權限",
+    "emailPlaceholder": "admin@example.com",
+    "namePlaceholder": "張三",
+    "searchPlaceholder": "搜索管理員用戶...",
+    "accessDenied": "訪問被拒絕",
+    "accessDeniedMessage": "只有超級管理員才能管理管理員用戶。",
+    "roleSuperAdminDesc": "完全訪問所有功能，包括用戶管理",
+    "roleAdminDesc": "可以管理內容和批准提交",
+    "roleViewerDesc": "所有部分的只讀訪問"
   }
 }
+

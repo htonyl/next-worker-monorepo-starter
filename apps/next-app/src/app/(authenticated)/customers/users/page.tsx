@@ -1,6 +1,7 @@
 "use client";
 
 import { useQuery } from "@tanstack/react-query";
+import { useTranslations } from "next-intl";
 import { apiClient } from "@/lib/api-client";
 import { DataTable } from "@/components/data-table";
 import { Button } from "@/components/ui/button";
@@ -11,6 +12,7 @@ import type { User } from "@/lib/types";
 import { useRouter } from "next/navigation";
 
 export default function UsersPage() {
+  const t = useTranslations("users");
   const router = useRouter();
 
   const { data: users, isLoading } = useQuery({
@@ -21,7 +23,7 @@ export default function UsersPage() {
   const columns: ColumnDef<User>[] = [
     {
       accessorKey: "name",
-      header: "Name",
+      header: t("name"),
       cell: ({ row }) => row.original.name || "—",
     },
     {
@@ -36,7 +38,7 @@ export default function UsersPage() {
     },
     {
       id: "actions",
-      header: "Actions",
+      header: t("actions", { ns: "common" }),
       cell: ({ row }) => (
         <Button
           variant="ghost"
@@ -44,7 +46,7 @@ export default function UsersPage() {
           onClick={() => router.push(`/customers/users/${row.original.id}`)}
         >
           <Eye className="mr-2 h-4 w-4" />
-          View
+          {t("view")}
         </Button>
       ),
     },
@@ -54,12 +56,14 @@ export default function UsersPage() {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight">Users</h1>
-          <p className="text-muted-foreground">Manage your users</p>
+          <h1 className="text-3xl font-bold tracking-tight">{t("title")}</h1>
+          <p className="text-muted-foreground">
+            {t("description")}
+          </p>
         </div>
         {users && (
           <Badge variant="secondary" className="text-lg px-4 py-2">
-            {users.length} Total Users
+            {t("totalUsersCount", { count: users.length })}
           </Badge>
         )}
       </div>
@@ -73,7 +77,7 @@ export default function UsersPage() {
           columns={columns}
           data={users || []}
           searchKey="name"
-          searchPlaceholder="Search users by name..."
+          searchPlaceholder={t("searchPlaceholder")}
         />
       )}
     </div>

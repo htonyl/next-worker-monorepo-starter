@@ -3753,7 +3753,8 @@ const RAW_RUNTIME_STATE =
           ["react-dom", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:19.1.0"],\
           ["react-transition-state", "virtual:58b191255fa4c64307dd76bc462d80f50fc914498f3d9c158d5b747091fc6d1aa40d0b30c9665ae323e5a063b33a2e0d17506c231ef58bfd30543f819f5194ff#npm:2.3.1"],\
           ["recharts", "virtual:58b191255fa4c64307dd76bc462d80f50fc914498f3d9c158d5b747091fc6d1aa40d0b30c9665ae323e5a063b33a2e0d17506c231ef58bfd30543f819f5194ff#npm:2.15.4"],\
-          ["tailwind-merge", "npm:2.6.0"]\
+          ["tailwind-merge", "npm:2.6.0"],\
+          ["tslib", "npm:2.8.1"]\
         ],\
         "packagePeers": [\
           "@types/react-dom",\
