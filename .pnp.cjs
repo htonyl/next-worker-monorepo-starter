@@ -1757,6 +1757,7 @@ const RAW_RUNTIME_STATE =
           ["sonner", "virtual:5b608cbcc60024ba30d194e8bb2984a8519942aa23255168d14cd2a7658e5b0ed8b7ce8ee33c25e9a7baf3c14267d43b44105cdf9a7272773fdb2571622efd82#npm:2.0.7"],\
           ["tailwind-merge", "npm:3.4.0"],\
           ["tailwindcss", "npm:4.1.17"],\
+          ["tslib", "npm:2.8.1"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
           ["zod", "npm:4.1.12"]\
         ],\
