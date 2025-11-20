@@ -48,6 +48,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-config-next", "virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:15.4.6"],\
           ["next-worker-monorepo-starter", "workspace:."],\
           ["tailwindcss", "npm:4.1.17"],\
+          ["tsx", "npm:4.20.6"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
           ["wrangler", "virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:4.47.0"]\
         ],\
@@ -5573,6 +5574,7 @@ const RAW_RUNTIME_STATE =
           ["eslint-config-next", "virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:15.4.6"],\
           ["next-worker-monorepo-starter", "workspace:."],\
           ["tailwindcss", "npm:4.1.17"],\
+          ["tsx", "npm:4.20.6"],\
           ["typescript", "patch:typescript@npm%3A5.9.3#optional!builtin<compat/typescript>::version=5.9.3&hash=5786d5"],\
           ["wrangler", "virtual:e4e44759c1b4b5e44ee72fd8a6934e22016c5058707480c99ac2fd5c649a547c324ea19aaccecfe795a7177bd24fd8738656724d195475fd1ddcbf45ce78130d#npm:4.47.0"]\
         ],\
@@ -6756,6 +6758,18 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "../../../.yarn/berry/cache/tslib-npm-2.8.1-66590b21b8-10c0.zip/node_modules/tslib/",\
         "packageDependencies": [\
           ["tslib", "npm:2.8.1"]\
+        ],\
+        "linkType": "HARD"\
+      }]\
+    ]],\
+    ["tsx", [\
+      ["npm:4.20.6", {\
+        "packageLocation": "../../../.yarn/berry/cache/tsx-npm-4.20.6-78231068b5-10c0.zip/node_modules/tsx/",\
+        "packageDependencies": [\
+          ["esbuild", "npm:0.25.12"],\
+          ["fsevents", "patch:fsevents@npm%3A2.3.3#optional!builtin<compat/fsevents>::version=2.3.3&hash=df0bf1"],\
+          ["get-tsconfig", "npm:4.13.0"],\
+          ["tsx", "npm:4.20.6"]\
         ],\
         "linkType": "HARD"\
       }]\
