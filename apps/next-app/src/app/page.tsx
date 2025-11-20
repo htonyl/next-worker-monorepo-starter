@@ -1,52 +1,145 @@
-import Image from "next/image";
+"use client";
+
+import Link from "next/link";
+import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { useAuth } from "@/lib/auth-context";
+import {
+	LayoutDashboard,
+	Users,
+	Settings,
+	LogIn,
+	ArrowRight,
+} from "lucide-react";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 
 export default function Home() {
-	return (
-		<div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-			<main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-				<Image className="dark:invert" src="/next.svg" alt="Next.js logo" width={180} height={38} priority />
-				<ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-					<li className="mb-2 tracking-[-.01em]">
-						Get started by editing{" "}
-						<code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-							src/app/page.tsx
-						</code>
-						.
-					</li>
-					<li className="tracking-[-.01em]">Save and see your changes instantly.</li>
-				</ol>
+	const { user, loading } = useAuth();
+	const router = useRouter();
 
-				<div className="flex gap-4 items-center flex-col sm:flex-row">
-					<a
-						className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-						href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-						target="_blank"
-						rel="noopener noreferrer"
-					>
-						Read our docs
-					</a>
-				</div>
-			</main>
-			<footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-				<a
-					className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-					href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					<Image aria-hidden src="/file.svg" alt="File icon" width={16} height={16} />
-					Learn
-				</a>
-				<a
-					className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-					href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-					target="_blank"
-					rel="noopener noreferrer"
-				>
-					<Image aria-hidden src="/globe.svg" alt="Globe icon" width={16} height={16} />
-					Go to nextjs.org →
-				</a>
-			</footer>
-		</div>
-	);
+	// Auto-redirect authenticated users to dashboard
+	useEffect(() => {
+		if (!loading && user) {
+			router.push("/dashboard");
+		}
+	}, [user, loading, router]);
+
+	if (loading) {
+		return (
+			<div className="flex items-center justify-center min-h-screen bg-black">
+				<div className="animate-spin rounded-full h-8 w-8 border-b-2 border-white"></div>
+			</div>
+		);
+	}
+
+	const sections = [
+		{
+			title: "Overview",
+			description: "Dashboard and analytics",
+			icon: LayoutDashboard,
+			links: [{ name: "Dashboard", href: "/dashboard", description: "Analytics and metrics" }],
+		},
+		{
+			title: "Customers",
+			description: "Manage users",
+			icon: Users,
+			links: [
+				{ name: "Users", href: "/customers/users", description: "View and manage LINE bot users" },
+			],
+		},
+		{
+			title: "Settings",
+			description: "Admin and system settings",
+			icon: Settings,
+			links: [
+				{
+					name: "Admin Users",
+					href: "/settings/admins",
+					description: "Manage administrator accounts",
+				},
+			],
+		},
+	];
+
+	return (
+    <div className="min-h-screen bg-black">
+      <div className="container mx-auto px-4 py-16 max-w-6xl">
+        <div className="text-center mb-12">
+          <h1 className="text-4xl font-bold tracking-tight mb-4 text-white">
+            Next Worker Monorepo Starter
+          </h1>
+          <p className="text-lg text-gray-400 mb-8">Sample dashboard</p>
+          {!user && (
+            <Link
+              href="/login"
+              className="inline-flex items-center justify-center rounded-md bg-white text-black px-6 py-3 text-sm font-medium shadow transition-colors hover:bg-gray-200"
+            >
+              <LogIn className="mr-2 h-4 w-4" />
+              Login to Dashboard
+            </Link>
+          )}
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-2">
+          {sections.map((section) => {
+            const Icon = section.icon;
+            return (
+              <Card
+                key={section.title}
+                className="bg-zinc-900 border-zinc-800 hover:border-zinc-700 hover:shadow-lg hover:shadow-zinc-900/50 transition-all"
+              >
+                <CardHeader>
+                  <div className="flex items-center gap-2 mb-2">
+                    <Icon className="h-5 w-5 text-white" />
+                    <CardTitle className="text-white">
+                      {section.title}
+                    </CardTitle>
+                  </div>
+                  <CardDescription className="text-gray-400">
+                    {section.description}
+                  </CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="space-y-2">
+                    {section.links.map((link) => (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        className="flex items-center justify-between p-3 rounded-md hover:bg-zinc-800 transition-colors group"
+                      >
+                        <div>
+                          <div className="font-medium text-sm text-white">
+                            {link.name}
+                          </div>
+                          <div className="text-xs text-gray-400">
+                            {link.description}
+                          </div>
+                        </div>
+                        <ArrowRight className="h-4 w-4 text-gray-400 group-hover:text-white group-hover:translate-x-1 transition-all" />
+                      </Link>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            );
+          })}
+        </div>
+
+        <div className="mt-12 p-6 bg-zinc-900 rounded-lg border border-zinc-800">
+          <h3 className="font-semibold mb-2 flex items-center gap-2 text-white">
+            <Settings className="h-4 w-4" />
+            Quick Start
+          </h3>
+          <ul className="text-sm text-gray-300 space-y-1 ml-6 list-disc">
+            <li>
+              First time? Run the setup script to create your super admin
+              account
+            </li>
+            <li>Login with your credentials to access the full dashboard</li>
+            <li>Monitor analytics and user activity</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
 }
