@@ -6384,6 +6384,7 @@ __metadata:
     drizzle-orm: "npm:^0.44.7"
     eslint: "npm:^9"
     eslint-config-next: "npm:15.4.6"
+    next-intl: "npm:^4.5.5"
     tailwindcss: "npm:^4"
     tsx: "npm:^4.20.6"
     typescript: "npm:^5"
