@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 import { Eye } from "lucide-react";
 import { ColumnDef } from "@tanstack/react-table";
 import type { User } from "@/lib/types";
-import { useRouter } from "next/navigation";
+import { useRouter } from "@/i18n/routing";
 
 export default function UsersPage() {
   const router = useRouter();
