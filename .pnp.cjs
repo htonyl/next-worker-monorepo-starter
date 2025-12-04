@@ -156,10 +156,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@cloudflare/workers-types", [\
-      ["npm:4.20250902.0", {\
-        "packageLocation": "../../../.yarn/berry/cache/@cloudflare-workers-types-npm-4.20250902.0-964f2f0604-10c0.zip/node_modules/@cloudflare/workers-types/",\
+      ["npm:4.20251202.0", {\
+        "packageLocation": "../../../.yarn/berry/cache/@cloudflare-workers-types-npm-4.20251202.0-3d96d92ef1-10c0.zip/node_modules/@cloudflare/workers-types/",\
         "packageDependencies": [\
-          ["@cloudflare/workers-types", "npm:4.20250902.0"]\
+          ["@cloudflare/workers-types", "npm:4.20251202.0"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1768,7 +1768,7 @@ const RAW_RUNTIME_STATE =
       ["workspace:apps/worker", {\
         "packageLocation": "./apps/worker/",\
         "packageDependencies": [\
-          ["@cloudflare/workers-types", "npm:4.20250902.0"],\
+          ["@cloudflare/workers-types", "npm:4.20251202.0"],\
           ["@next-worker-monorepo-starter/worker", "workspace:apps/worker"],\
           ["@types/node", "npm:24.10.1"],\
           ["bcryptjs", "npm:3.0.3"],\
@@ -5254,7 +5254,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/__virtual__/drizzle-orm-virtual-5b5691636f/4/.yarn/berry/cache/drizzle-orm-npm-0.44.7-0e87e239b7-10c0.zip/node_modules/drizzle-orm/",\
         "packageDependencies": [\
           ["@aws-sdk/client-rds-data", null],\
-          ["@cloudflare/workers-types", "npm:4.20250902.0"],\
+          ["@cloudflare/workers-types", "npm:4.20251202.0"],\
           ["@electric-sql/pglite", null],\
           ["@libsql/client", null],\
           ["@libsql/client-wasm", null],\
@@ -9895,7 +9895,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@cloudflare/kv-asset-handler", "npm:0.4.0"],\
           ["@cloudflare/unenv-preset", "virtual:12b9ec209b53f5197cf50337a413cb51cd83a5ad6c39b35e360754e80a373237530c21c9e84a5d4441c9db2c963a0a78caea655393c1a4e15dd57702b07b81de#npm:2.7.10"],\
-          ["@cloudflare/workers-types", "npm:4.20250902.0"],\
+          ["@cloudflare/workers-types", "npm:4.20251202.0"],\
           ["@types/cloudflare__workers-types", null],\
           ["blake3-wasm", "npm:2.1.5"],\
           ["esbuild", "npm:0.25.4"],\
