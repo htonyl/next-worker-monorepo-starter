@@ -1,16 +1,20 @@
 {
-	"name": "@next-worker-monorepo-starter/worker",
-	"type": "module",
-	"scripts": {
-		"dev": "wrangler dev",
-		"deploy": "wrangler deploy --minify",
-		"cf-typegen": "wrangler types --env-interface CloudflareBindings"
-	},
-	"dependencies": {
-		"hono": "^4.10.6"
-	},
-	"devDependencies": {
-		"@cloudflare/workers-types": "4.20250902.0",
-		"wrangler": "^4.47.0"
-	}
+  "name": "@next-worker-monorepo-starter/worker",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "migrate": "drizzle-kit generate --config",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.44.7",
+    "hono": "^4.10.6"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "4.20250902.0",
+    "@types/node": "^24.10.1",
+    "drizzle-kit": "^0.31.8",
+    "wrangler": "^4.47.0"
+  }
 }

@@ -14,7 +14,8 @@
     "deploy:next-app": "yarn workspace @next-worker-monorepo-starter/next-app deploy",
     "deploy:worker": "yarn workspace @next-worker-monorepo-starter/worker deploy",
     "lint:next-app": "yarn workspace @next-worker-monorepo-starter/next-app lint",
-    "cf-typegen:worker": "yarn workspace @next-worker-monorepo-starter/worker cf-typegen"
+    "cf-typegen:worker": "yarn workspace @next-worker-monorepo-starter/worker cf-typegen",
+    "db:migrate:worker": "yarn workspace @next-worker-monorepo-starter/worker migrate"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
@@ -22,6 +23,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "drizzle-orm": "^0.44.7",
     "eslint": "^9",
     "eslint-config-next": "15.4.6",
     "tailwindcss": "^4",
